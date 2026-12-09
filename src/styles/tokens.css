@@ -1,0 +1,28 @@
+/**
+ * AdminUI Plus —— 设计令牌
+ *
+ * 作者归属：
+ * - 令牌数值来源：AdminUI 2.1 custom.css © 随然（https://ranzt.com/），与原版硬编码一一对应
+ * - 令牌化整理：exyone（https://blog.exyon.ee/）
+ *
+ * 不改变任何计算值；如需新增令牌请手工追加到末尾。
+ */
+:root {
+  --aui-accent: #3d69aa;
+  --aui-accent-hover: #6390e8;
+  --aui-bg: #f1f2f4;
+  --aui-surface: #fff;
+  --aui-thead: #fdfdff;
+  --aui-hover: #f8f8f8;
+  --aui-ink: #333;
+  --aui-muted: #70747b;
+  --aui-line: #eee;
+  --aui-shadow-card: 0 2px 7px 0 rgba(0, 0, 0, .05);
+  --aui-radius: 5px;
+  --aui-radius-sm: 3px;
+  --aui-header-h: 64px;
+  --aui-menu-h: 36px;
+  --aui-leftmenu-h: 42px;
+  --aui-sidebar-w: 13rem;
+  --aui-sidebar-w-sm: 9rem;
+}

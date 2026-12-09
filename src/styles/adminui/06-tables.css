@@ -1,0 +1,109 @@
+/* AdminUI Plus · 表格列表
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+#divMain2 table {
+  box-shadow: var(--aui-shadow-card);
+  background-color: #fff;
+  background-clip: border-box;
+  border-radius: var(--aui-radius);
+  margin-bottom:20px!important;
+  overflow: hidden;
+}
+#divMain2 .edui-default table {
+  margin-bottom: 0!important;
+}
+#tbStatistic .td20 {
+  width: 6%;
+}
+#thankslist .td20 {
+  width: 15%;
+}
+#divMain table th, #divMain table td, #tbUpdateInfo p {
+  padding-left: 20px;
+  padding-right: 10px;
+}
+#divMain table tr th:first-child{
+  min-width: 60px;
+}
+#divMain form table.tableFull th:not(.imgcheck),
+#divMain form table.tableFull td:not(.imgcheck),
+#divMain form table.tableFull td div:not(.imgcheck),
+#divMain form table.tableFull td span:not(.imgcheck){
+  /*width: auto;*/
+  max-width: 350px!important;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+/*很多国产浏览器比如QQ浏览器好像还不支持:not()  https://caniuse.com/?search=%3Anot()*/
+#divMain form table .imgcheck{
+  overflow: unset;
+}
+#divMain table td:last-child{
+  padding-right: 20px;
+}
+#tbUpdateInfo p:nth-child(n+8) {
+  display: none;
+}
+#tbUpdateInfo p:nth-child(n+7) {
+  border: none;
+}
+#divMain td, th {
+  border-right:none;
+}
+/*附件管理，日期不折行*/
+#divMain .tableFull td.td15{
+  white-space: nowrap;
+}
+#divMain table > tbody > tr, #tbUpdateInfo p {
+  border-bottom:1px solid var(--aui-line);
+}
+#tbUpdateInfo td {
+  padding: 0!important;
+}
+#tbUpdateInfo td:hover {
+  background: none;
+}
+#tbUpdateInfo p {
+  line-height: 2.5;
+}
+#tbUpdateInfo p:last-child {
+  line-height: 3;
+}
+#divMain table tbody tr:last-child {
+  border-bottom: none;
+}
+#divMain table th {
+  background: var(--aui-thead);
+  line-height: 2;
+  border-bottom: 2px solid var(--aui-line);
+  text-align: left;
+  padding-left: 16px;
+}
+#thankslist td a, #thankslist td span {
+  padding-right:9px;
+}
+#divMain #thankslist tr:first-child {
+  border-bottom:1px solid var(--aui-line);
+}
+#tbStatistic tr td:nth-child(3) {
+  border-left:1px solid var(--aui-line);
+}
+table.table_striped > tbody > tr:nth-of-type(2n+1) {
+  background-color: transparent;
+}
+table.table_hover > tbody > tr > td:hover, table.table_hover > tbody > tr > th:hover, table.table_hover > tbody > tr:hover > td, table.table_hover > tbody > tr:hover > th, #tbUpdateInfo p:hover {
+  background-color: var(--aui-hover);
+}
+table > tbody > tr > td:hover, table > tbody > tr > th:hover, table > tbody > tr:hover > td, table > tbody > tr:hover > th {
+  background-color: var(--aui-hover);
+}
+table > tbody > tr:nth-of-type(2n+1) {
+  background-color: #fff;
+}
+.tableBorder {
+  margin-bottom: 0;
+  margin-top: 0;
+}

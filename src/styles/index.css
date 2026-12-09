@@ -1,0 +1,30 @@
+/**
+ * AdminUI Plus —— 样式入口
+ *
+ * 作者归属：
+ * - 原版样式：AdminUI 2.1 custom.css © 随然（https://ranzt.com/）
+ * - 拆分 / 令牌化 / 构建管线：exyone（https://blog.exyon.ee/）
+ *
+ * 拆分保持原规则顺序，层叠结果与原版完全一致；令牌值与原版硬编码一一对应。
+ * 文件由原版 custom.css 无损拆分生成（见各文件头注释）。
+ */
+
+@import './tokens.css';
+@import './adminui/01-editor.css';
+@import './adminui/02-base.css';
+@import './adminui/03-header.css';
+@import './adminui/04-sidebar.css';
+@import './adminui/05-index-page.css';
+@import './adminui/06-tables.css';
+@import './adminui/07-hint.css';
+@import './adminui/08-page.css';
+@import './adminui/09-forms.css';
+@import './adminui/10-theme.css';
+@import './adminui/11-widgets.css';
+@import './adminui/12-appstore.css';
+@import './adminui/13-jquery-ui.css';
+@import './adminui/14-misc.css';
+@import './adminui/15-responsive.css';
+
+/* 原版可选样式：原版 include.php 中默认未启用，保持注释状态以还原行为 */
+/* @import './fixed-mobile-header.css'; */

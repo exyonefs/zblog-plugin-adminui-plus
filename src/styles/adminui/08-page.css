@@ -1,0 +1,106 @@
+/* AdminUI Plus · 页头标题、分页、二级导航、内容盒
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+.divHeader {
+  margin-bottom: 5px;
+}
+.divHeader, .divHeader2 {
+  background: none!important;
+  /*兼容部分插件设置了没做控制的图标*/
+  background-position: -999px !important;
+  background-repeat: no-repeat !important;
+}
+/*去掉新建文章的[文章编辑]标题*/
+ .divHeader2 {
+  display: none;
+}
+.divHeader i, .divHeader2 i {
+  display: none;
+}
+.main > #divMain > div[class^="divHeader"], .main > #divMain2 > div[class^="divHeader"] {
+  padding-left: 2px;
+  margin-top: 15px;
+}
+.user #avatar {
+  border-radius: var(--aui-radius);
+}
+#divMain .pagebar a {
+  border-radius: 0.3em;
+  border:none;
+  margin: 1px;
+  padding:0;
+  background: #fff;
+  height: 40px;
+  width: 40px;
+  display: inline-block;
+  line-height: 40px;
+  text-align: center;
+  color: var(--aui-ink);
+  box-shadow: var(--aui-shadow-card);
+}
+#divMain .pagebar a:hover {
+  border:none;
+  color: #fff;
+  background: var(--aui-accent-hover);
+}
+.pagebar span {
+  font-weight: normal;
+}
+.SubMenu a {
+  float: left !important;
+  background: #fff;
+  border-radius: var(--aui-radius-sm);
+  border: 1px solid #eaeaea;
+}
+.SubMenu span.m-now {
+  background: var(--aui-accent);
+  border-radius: var(--aui-radius-sm);
+}
+.SubMenu a:hover span.m-now {
+  color: #fff;
+}
+.SubMenu a:hover {
+  box-shadow: var(--aui-shadow-card);
+  background: linear-gradient(to bottom, #fff, var(--aui-hover));
+  border: 1px solid #ddd;
+}
+.SubMenu span {
+  color: #666;
+}
+.SubMenu span:hover {
+  color: var(--aui-ink);
+}
+.content-box-header .content-box-tabs li a span {
+  padding: 5px 20px;
+}
+.content-box li, .content-box li a, .content-box .content-box-tabs a, .content-box .content-box-tabs a.current {
+  height: 2.8em;
+  line-height: 2.8em;
+  display: inline-block;
+}
+.content-box li a {
+  background: transparent;
+  color:var(--aui-ink)!important;
+}
+.content-box li a:hover {
+  background: #e8e8e8;
+  border-top: 2px solid #ddd;
+}
+.content-box .content-box-tabs a {
+  border:none;
+  border-top: 2px solid transparent;
+  padding:0;
+  margin: 0;
+}
+.content-box .content-box-tabs a.current {
+  background: #fff;
+  padding: 0;
+  margin: 0;
+  color: var(--aui-accent)!important;
+  border-top:2px solid var(--aui-accent);
+}
+#divMain .content-box-content{
+  border-top-left-radius: 0;
+}

@@ -1,0 +1,33 @@
+/* AdminUI Plus · UEditor 工具栏与表格排序按钮
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+/*修改默认编辑器面板的渐变灰为纯白*/
+.edui-default .edui-editor-toolbarboxouter {
+  background-color: #fff!important;
+  background-image: linear-gradient(to bottom, #fff, #fff)!important;
+}
+/*表格列表升降排序显示优化（要不做这个插件都没发现有这功能）*/
+th {
+  position: relative;
+}
+th a.order_button.element-visibility-hidden{
+  visibility: visible!important;
+}
+th a.order_button{
+  position: absolute!important;
+  width: 30px!important;
+  height: 30px!important;
+  line-height: 30px!important;
+}
+th a.order_button i{
+  position: absolute!important;
+  font-size: 2em!important;
+  top:-1px!important;
+  left:-5px!important;
+  width: inherit;
+  height: inherit;
+  text-align: center;
+  line-height: inherit;
+}

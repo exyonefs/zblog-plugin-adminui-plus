@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AdminUI Plus · 本地预览</title>
+  <!--
+    AdminUI Plus 本地样式/交互预览页（不参与插件打包）
+    原版：AdminUI 2.1 © 随然（https://ranzt.com/）
+    升级：exyone（https://blog.exyon.ee/）
+  -->
+  <!-- 真实 Z-BlogPHP 后台基础样式（仅本地预览用） -->
+  <link rel="stylesheet" href="./admin2.css">
+  <!-- 构建产物 -->
+  <link rel="stylesheet" href="../dist/adminui-plus.css?r=7">
+</head>
+<body class="body-admin admin-root">
+  <div class="hint">
+    <p class="hint hint_succeed">保存成功！<a href="#">查看设置</a></p>
+  </div>
+
+  <header class="header">
+    <div class="logo">
+      <a href="#" title="站点首页" target="_blank">
+        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Z-Blog">
+      </a>
+    </div>
+    <div class="user">
+      <a href="#" title="编辑资料">
+        <img src="data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3e%3crect width='40' height='40' rx='20' fill='%233d69aa'/%3e%3ctext x='20' y='26' font-size='16' text-anchor='middle' fill='white'%3eA%3c/text%3e%3c/svg%3e" width="40" height="40" id="avatar" alt="Avatar">
+      </a>
+      <div class="username"><span>管理员：Admin</span></div>
+      <div class="userbtn">
+        <a class="profile" href="#/profile" target="_blank"><i class="icon-globe2"></i> <span>返回前台</span></a>
+        <a class="logout" href="#/logout"><i class="icon-power"></i> <span>退出</span></a>
+      </div>
+    </div>
+    <div class="menu">
+      <ul id="topmenu">
+        <li id="topmenu1"><a href="#/admin"><i class="icon-house"></i> 后台首页</a></li>
+        <li id="topmenu2"><a href="#/setting"><i class="icon-gear"></i> 网站设置</a></li>
+        <li id="nav_article" class="on"><a href="#/article"><i class="icon-pencil"></i> 文章管理</a></li>
+        <li id="nav_category"><a href="#/category"><i class="icon-folder"></i> 分类管理</a></li>
+        <li id="nav_plugin"><a href="#/plugin"><i class="icon-puzzle"></i> 插件管理</a></li>
+        <li id="nav_theme"><a href="#/theme"><i class="icon-palette"></i> 主题管理</a></li>
+        <li id="nav_official"><a href="https://www.zblogcn.com/" target="_blank"><i class="icon-zblog"></i> 官方网站</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <aside class="left">
+    <ul id="leftmenu">
+      <li class="on"><a href="#/admin"><span><i class="icon-house"></i>后台首页</span></a></li>
+      <li><a href="#/article"><span><i class="icon-pencil"></i>文章管理</span></a></li>
+      <li><a href="#/category"><span><i class="icon-folder"></i>分类管理</span></a></li>
+      <li><a href="#/tag"><span><i class="icon-tag"></i>标签管理</span></a></li>
+      <li><a href="#/comment"><span><i class="icon-comment"></i>评论管理</span></a></li>
+      <li class="split"><hr></li>
+      <li><a href="#/plugin"><span><i class="icon-puzzle"></i>插件管理</span></a></li>
+      <li><a href="#/theme"><span><i class="icon-palette"></i>主题管理</span></a></li>
+      <li><a href="#/setting"><span><i class="icon-gear"></i>网站设置</span></a></li>
+    </ul>
+  </aside>
+
+  <section class="main">
+    <div id="divMain">
+      <div class="divHeader"><span>文章管理</span></div>
+      <div class="SubMenu">
+        <a href="#"><span class="m-now">文章列表</span></a>
+        <a href="#"><span>新建文章</span></a>
+        <a href="#"><span>分类</span></a>
+      </div>
+
+      <div id="divMain2">
+        <form class="search" method="post" action="#">
+          <input type="text" name="search" placeholder="搜索标题或正文" style="width: 320px;">
+          <select class="edit" style="width: 140px;">
+            <option>全部分类</option>
+            <option>默认分类</option>
+          </select>
+          <input type="submit" class="button" value="搜索">
+        </form>
+
+        <table class="tableBorder table_striped table_hover">
+          <thead>
+            <tr>
+              <th style="width: 44px;"><input type="checkbox"></th>
+              <th>标题 <a class="order_button element-visibility-hidden" href="#"><i class="icon-arrow-down-up"></i></a></th>
+              <th>分类</th>
+              <th>作者</th>
+              <th>发布时间</th>
+              <th>状态</th>
+              <th style="width: 120px;">操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="checkbox"></td>
+              <td><a href="#">在 TypeScript 与 PostCSS 之间寻找后台界面的平衡</a></td>
+              <td>技术随笔</td>
+              <td>Admin</td>
+              <td>2026-12-09 13:45</td>
+              <td><span style="color:#2f8a35;">已发布</span></td>
+              <td><a href="#">编辑</a> | <a href="#">删除</a></td>
+            </tr>
+            <tr>
+              <td><input type="checkbox"></td>
+              <td><a href="#">关于响应式后台的一些设计笔记</a></td>
+              <td>设计</td>
+              <td>Admin</td>
+              <td>2026-12-08 21:10</td>
+              <td><span style="color:#8a6d2f;">草稿</span></td>
+              <td><a href="#">编辑</a> | <a href="#">删除</a></td>
+            </tr>
+            <tr>
+              <td><input type="checkbox"></td>
+              <td><a href="#">迁移旧插件时容易忽略的几件事</a></td>
+              <td>技术随笔</td>
+              <td>Admin</td>
+              <td>2026-12-07 09:02</td>
+              <td><span style="color:#2f8a35;">已发布</span></td>
+              <td><a href="#">编辑</a> | <a href="#">删除</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="pagebar">
+          <span>1</span>
+          <a href="#">2</a>
+          <a href="#">3</a>
+          <a href="#">下一页</a>
+        </div>
+
+        <form method="post" action="#">
+          <div class="editmod">
+            <label class="editinputname">站点副标题</label>
+            <input type="text" class="edit" value="一个安静写作的地方" style="width: 420px;">
+          </div>
+          <div class="editmod">
+            <label class="editinputname">描述</label>
+            <textarea class="edit" style="width: 420px; height: 90px;">用于本地预览后台表单的样式。</textarea>
+          </div>
+          <div class="editmod">
+            <input type="submit" class="button" value="保存设置">
+            <input type="button" class="button" value="取消">
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="../dist/adminui-plus.js?r=6"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+/* AdminUI Plus · 主题管理页
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+#frmTheme div.theme-other {
+  background: var(--aui-hover);
+  border-radius: var(--aui-radius);
+}
+#frmTheme div.theme-other:hover {
+  border: 1px solid #fff;
+  box-shadow: 0 1px 12px 0 #ccc;
+}
+#frmTheme div.theme-now {
+  float: left;
+  background: #fff;
+  padding: .6em 1em;
+  margin: 0 1em 1em 0;
+  border: 1px solid var(--aui-accent);
+  border-radius: var(--aui-radius);
+  box-shadow: var(--aui-shadow-card);
+}
+#frmTheme div.theme-img span {
+  border-radius: var(--aui-radius-sm);
+}
+form#frmTheme {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+#frmTheme div.theme {
+  box-sizing: border-box;
+  width: 19%;
+  margin-bottom: calc((100% - 19%*5)/4);
+  margin-right: calc((100% - 19%*5)/4);
+}
+form#frmTheme .theme:nth-child(5n+3) {
+  margin-right: 0;
+}
+#frmTheme div.theme-now div,
+#frmTheme div.theme-other div {
+  max-width: 100%;
+}
+#frmTheme div.theme select.edit {
+  width: calc(100% - 80px);
+}
+#frmTheme div.theme select.edit {
+  height: 29px;
+}
+#frmTheme div.theme-img span {
+  height: 23vh;
+  padding-bottom: 0;
+}
+#frmTheme div.theme-img span img {
+  position: relative;
+}

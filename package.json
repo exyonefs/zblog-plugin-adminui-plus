@@ -1,0 +1,27 @@
+{
+  "name": "adminui-plus",
+  "private": true,
+  "version": "1.2.0",
+  "description": "AdminUI Plus —— Z-BlogPHP 响应式后台界面（原版 AdminUI 2.1 © 随然；升级重写 exyone）",
+  "author": "exyone <exyone.dev@icloud.com> (https://blog.exyon.ee/)",
+  "contributors": [
+    "随然 (https://ranzt.com/) —— 原版 AdminUI 2.1 作者"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "release": "node build/release.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint:css": "stylelint \"src/**/*.css\""
+  },
+  "devDependencies": {
+    "postcss-preset-env": "^10.2.0",
+    "stylelint": "^16.12.0",
+    "stylelint-config-standard": "^36.0.0",
+    "stylelint-order": "^6.0.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

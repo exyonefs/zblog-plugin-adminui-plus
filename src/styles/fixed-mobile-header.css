@@ -1,0 +1,36 @@
+/* AdminUI Plus · 可选样式：移动端固定页头
+ * 来源：原版 AdminUI 2.1 fixed-mobile-header.css（© 随然，https://ranzt.com/）原样保留
+ * 原版 include.php 中默认未启用；如需启用，在 src/styles/index.css 中取消注释引入
+ */
+
+@media screen and (max-width: 992px) {
+  #divMain {
+    margin-top: 64px;
+  }
+  .header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999999;
+    box-shadow: 0 2px 7px 0 rgba(0, 0, 0, .05);
+  }
+  .header .user {
+    margin-top: 330px;
+    width: 100%;
+    z-index: 99999;
+    position: static;
+    flex: 1;
+    margin-right: 20px;
+  }
+  #topmenu:after {
+    content:"";
+    display: block;
+    height: 50px;
+    width: 20px;
+    position: fixed;
+    top: 84px;
+    right: 0;
+    z-index: 9;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.50) 9%, #fff 100%);
+  }
+}

@@ -1,0 +1,53 @@
+/* AdminUI Plus · 对 zb_system/css/admin2.css 的基础覆写（链接、画布、顶部菜单）
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+/*override古老的/zb_system/css/admin2.css*/
+a:hover {
+  color: var(--aui-accent);
+}
+body {
+  background: var(--aui-bg);
+  min-width: 100%;
+}
+#divMain input[type="text"], #divMain select, #divMain textarea, form.search input[type="file"]{
+  color: var(--aui-ink);
+}
+#topmenu {
+  display: flex;
+  list-style: none;
+  padding: 0;
+}
+/*删除[官方网站]，到usr那边再js创建*/
+#topmenu li:last-child {
+  display: none;
+}
+/*让[后台首页]&[网站设置]一直排在前面*/
+#topmenu1 {
+  order: -2;
+}
+#topmenu2 {
+  order: -1;
+}
+.menu {
+  height: var(--aui-menu-h);
+  line-height: var(--aui-menu-h);
+}
+.menu ul li, .menu ul li a, .menu ul li a:hover {
+  line-height: inherit;
+  height: inherit;
+  border-radius: var(--aui-radius);
+  color: var(--aui-ink);
+  background: transparent;
+}
+.menu ul li a, .menu ul li a:hover {
+  padding: 0 10px;
+}
+.menu ul li a:hover {
+  background: var(--aui-bg);
+}
+.menu ul li.on a, .menu ul li.on a span, .menu ul li.on a i {
+  color: var(--aui-accent);
+  background: var(--aui-bg);
+}

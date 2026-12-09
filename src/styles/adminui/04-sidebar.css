@@ -1,0 +1,81 @@
+/* AdminUI Plus · 左侧主菜单
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+.left {
+  background: transparent;
+  width: var(--aui-sidebar-w);
+}
+.main {
+  padding-left: var(--aui-sidebar-w);
+  padding-right: 20px;
+}
+#divMain2{
+  margin-bottom: 20px;
+}
+.left #leftmenu {
+  margin-top: 20px;
+}
+.left #leftmenu li {
+  height: var(--aui-leftmenu-h);
+  background: transparent;
+  cursor: pointer;
+}
+.left #leftmenu li span i {
+  line-height: var(--aui-leftmenu-h);
+  color: var(--aui-muted);
+  display: inline-block;
+  vertical-align: top;
+  padding-left: 10px;
+}
+.left #leftmenu li a:hover span i {
+  color: var(--aui-accent);
+}
+.left #leftmenu .on a span i, .left #leftmenu .on a:hover span i {
+  color: #fff;
+}
+.left #leftmenu a, .left #leftmenu span {
+  width: inherit;
+  height: var(--aui-leftmenu-h);
+  line-height: var(--aui-leftmenu-h);
+  cursor: pointer;
+  padding-right: 1em;
+  border-radius: var(--aui-radius);
+  overflow: hidden;
+}
+.left #leftmenu, .left #leftmenu li {
+  width: calc(100% - 10px);
+  padding-left: 10px;
+}
+.left #leftmenu a:hover {
+  color: var(--aui-accent);
+  background: #fff;
+  box-shadow: var(--aui-shadow-card);
+}
+.left #leftmenu li.split {
+  border-top: 1px solid #ccc;
+  margin: 5px 0 10px 40px;
+  width: calc(100% - 100px);
+  height: 1px !important;
+  text-align: center;
+  background: transparent;
+}
+#leftmenu .split {
+  font-size: 12px;
+  color:#d2d5df;
+}
+#divMain a, #divMain2 a {
+  color: var(--aui-accent);
+}
+#divMain a:hover, #divMain2 a:hover {
+  color: var(--aui-accent);
+}
+.left #leftmenu .on a, .left #leftmenu #on a:hover, .left #leftmenu #on a:hover span i {
+  color: #fff;
+  background: var(--aui-accent-hover);
+}
+.left #leftmenu span.bgicon {
+  background-position: 10px 14px;
+  padding-left: 32px;
+}

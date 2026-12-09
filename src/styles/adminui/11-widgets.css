@@ -1,0 +1,108 @@
+/* AdminUI Plus · 侧栏组件与文章编辑页
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+.widget-list {
+  border: none;
+  background: #fff;
+  box-shadow: var(--aui-shadow-card);
+  border-radius: var(--aui-radius);
+  padding-bottom: 30px;
+}
+.widget-list-header, .siderbar-header, .siderbar-note {
+  background: var(--aui-thead);
+  line-height: 2;
+  border-bottom: 2px solid var(--aui-line);
+  text-align: left;
+  padding-left: 20px;
+  border-radius: var(--aui-radius);
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.siderbar-drop {
+  border-radius: var(--aui-radius);
+}
+.siderbar-note {
+  border: none;
+}
+.widget-list-note, .siderbar-note {
+  text-align: left;
+  padding: 0 20px;
+  margin: 10px 0 20px 0;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.widget-left .widget {
+  /*width: calc((100% - 6*20px)/3);jq.ui拖拽后宽度会变长，暂时不改，保持原有固定宽度*/
+  border: none;
+  margin: 5px 20px;
+  padding: 0px;
+}
+.widget {
+  border: none;
+}
+.widget_source_system .widget-title{
+  background: var(--aui-bg);
+  border-radius: var(--aui-radius-sm);
+  border: 1px solid #e6e6e6;
+}
+.widget-title i {
+  margin-left: 5px;
+  margin-right: 5px;
+  color: var(--aui-accent);
+}
+.widget-title a:hover i {
+  color: var(--aui-accent-hover);
+}
+.widget_source_plugin .widget-title {
+  background: #fbebda;
+  border-radius: var(--aui-radius-sm);
+  border: 1px solid #f9dac4;
+}
+.widget_source_theme .widget-title,
+.widget_source_themeinclude .widget-title{
+  background: #d6e4ff;
+  border-radius: var(--aui-radius-sm);
+  border: 1px solid #c4ccf9;
+}
+.siderbar-sort-list {
+  min-height: 50px;
+}
+.siderbar-header:hover {
+  background: #fff;
+}
+.siderbar-list .ui-icon {
+  margin-top: 6px;
+}
+#response5 strong {
+  background: var(--aui-accent);
+  border:none;
+  border-radius: var(--aui-radius-sm);
+}
+#response5 strong:hover {
+  background: var(--aui-accent-hover);
+}
+.uploadimg strong {
+  border-radius: var(--aui-radius-sm)!important;
+  margin-top: 4px!important;
+}
+#divMain2.edit form#edit {
+  background: #fff;
+  box-shadow: var(--aui-shadow-card);
+  border-radius: var(--aui-radius);
+  padding: 20px;
+  margin: 20px 0;
+  overflow: auto;
+  zoom: 1;
+}
+#totorobox textarea {
+  border: 1px solid #ddd;
+}
+.pagebar {
+  padding: 0em 0 2em 0;
+}
+.tdCenter.plugin img{
+  border-radius: var(--aui-radius);
+}

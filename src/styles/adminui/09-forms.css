@@ -1,0 +1,49 @@
+/* AdminUI Plus · 表单控件与按钮
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+#LinksManageList input,#divMain input[type="text"]:focus-visible, #divMain textarea:focus-visible {
+  outline: none;
+}
+#LinksManageList input:focus,input[name="app_token"]:focus,#divMain input[type="text"]:focus, #divMain textarea:focus,input.edit:focus,input[type="password"]:focus{
+  border-color: var(--aui-accent);
+  outline: 0;
+  box-shadow: 0 0 0 .2rem rgba(13,110,253,.1);
+}
+#LinksManageList input,input[name="app_token"],#divMain input[type="text"], #divMain select, #divMain textarea, form.search input[type="file"],
+input.edit,input[type="password"] {
+  border-radius: var(--aui-radius-sm);
+}
+input[name="app_token"],#divMain input[type="text"],input.edit {
+  height: 33px;
+}
+input[name="app_token"],#divMain input[type="text"], #divMain textarea,input.edit,input[type="password"] {
+  padding: 10px;
+  min-width: 60px;/*处理部分主题配置项给的宽度太小*/
+}
+input.button, input[type="submit"], input[type="button"] {
+  color: #ffffff;
+  font-size: 1.05em;
+  height: 29px;
+  padding: 2px 18px 3px 18px;
+  margin: 0;
+  background: var(--aui-accent);
+  border: none;
+  cursor: pointer;
+  border-radius: var(--aui-radius-sm);
+}
+input.button:hover {
+  background: var(--aui-accent-hover);
+}
+form.search {
+  padding: 5px 1em;
+  position: relative;
+  background: #fff;
+  margin: 0.4em 0 0.8em 0;
+  border-radius: var(--aui-radius);
+  box-shadow: var(--aui-shadow-card);
+}
+.tdCenter {
+  text-align: left;
+}

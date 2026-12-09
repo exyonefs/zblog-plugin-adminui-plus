@@ -1,0 +1,40 @@
+/* AdminUI Plus · 后台首页三模块布局
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+/*调整首页布局*/
+.indexPage2#divMain2 {
+  display: flex;
+  flex-wrap: wrap;
+}
+#thankslist td i {
+  color: var(--aui-muted);
+}
+#tbUpdateInfo b{
+  font-weight: normal;
+}
+#tbUpdateInfo, #thankslist {
+  box-sizing: border-box;
+  width: calc(50% - 10px);
+}
+#tbUpdateInfo {
+  margin-right: 20px;
+}
+#tbStatistic {
+  width: 100%;
+}
+/*去掉多余的刷新按钮*/
+#tbUpdateInfo table th small {
+  display: none;
+}
+.indexPage table th > i {
+  display: none;
+}
+#tbUpdateInfo table p b {
+  font-weight: normal;
+}
+#tbUpdateInfo table a {
+  color: var(--aui-ink)!important;
+  text-decoration: none;
+}

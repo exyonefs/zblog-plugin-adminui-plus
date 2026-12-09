@@ -1,0 +1,253 @@
+/* AdminUI Plus · 应用中心（appcentre_server）覆写
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+/*override https://app-cdn.zblogcn.com/zb_users/theme/appcentre_server/style/app.8d1ccdb028e14d2abd997d95d7fbbf57.css*/
+.page-client .container {
+  max-width: 100%!important;
+}
+.page-footer {
+  background: transparent!important;
+  text-align: center!important;
+  color: #b2b5bd!important;
+  font-size: 12px!important;
+}
+.page-footer .container{
+  max-width:100%!important;
+}
+.page-client .pagebar a {
+  border: none!important;
+  background: var(--aui-bg)!important;
+  box-shadow: none!important;
+}
+.page-client #divComments a {
+  color:var(--aui-ink)!important;
+}
+.page-client .pagebar a:hover {
+  background: var(--aui-accent-hover)!important;
+}
+.page-client .pagebar a:hover span {
+  color: #fff!important;
+}
+.page-client .page-with-sidebar{
+  gap:10px;
+}
+.page-client .page-with-sidebar .content h2 {
+  border-left: none!important;
+  color: #444!important;
+}
+.page-client .page-with-sidebar .pagebar{
+  padding-left:0!important;
+  text-align: left!important;
+}
+.page-client {
+  padding:20px 10px 10px 10px !important;
+  background: #fff!important;
+  border-radius: var(--aui-radius)!important;
+  box-shadow: var(--aui-shadow-card)!important;
+}
+.page-client .clickable-link {
+  border: none!important;
+  border-radius: var(--aui-radius)!important;
+}
+.app-content .app-content-data .contents > div img{
+  max-width: 100% !important;
+  height: auto !important;
+}
+.app-intro-list .app-intro-aspplugin, .app-intro-list .app-intro-phpplugin {
+  background: #fafafa!important;
+}
+@media screen and (min-width: 1200px) {
+  .app-intro-list{
+    justify-content: flex-start!important;
+    gap: 20px!important;
+  }
+}
+#divMain2 .warning {
+  font-size: 1em!important;
+  line-height: 2em!important;
+  text-align: left!important;
+  background: white!important;
+  padding: 20px 20px!important;
+  box-shadow: var(--aui-shadow-card)!important;
+  border-radius: var(--aui-radius)!important;
+}
+#divMain2 .warning input.button {
+  padding: 8px 20px!important;
+}
+.page-client .sidebar-item .title h4 {
+  padding: 5px 10px !important;
+  border-left: none !important;
+  border-radius: var(--aui-radius) !important;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  background-image: linear-gradient(to left, #f9f9f9, var(--aui-bg)) !important;
+  border-left: 2px solid var(--aui-accent) !important;
+}
+.page-client #appbuy_local .content div p:first-child{
+  display: flex;
+  justify-content: space-between;
+}
+.page-client #divSearch input[type="text"] {
+  width: 300px!important;
+  border-top-right-radius: 0!important;
+  border-bottom-right-radius: 0!important;
+}
+.page-client #divSearch input[type="submit"] {
+  border-top-left-radius: 0!important;
+  border-bottom-left-radius: 0!important;
+  height: 33px;
+}
+.page-client #divComments li {
+  padding: 3px 0!important;
+}
+.page-client #divComments li a:hover {
+  color:var(--aui-accent) !important;
+}
+.page-client #divAppType button {
+  border-radius: var(--aui-radius-sm);
+  font-size: 14px!important;
+  padding: 10px 15px!important;
+}
+.page-client .index-app-header-list a {
+  font-size: 16px!important;
+}
+.page-client .index-box {
+  margin-bottom: 20px!important;
+}
+.page-client .index-box:first-child {
+  margin-bottom: 0!important;
+}
+.page-client .clickable-link{
+  border: none!important;
+  box-shadow: 0 1px 4px 0 #ddd !important;
+}
+.page-client .clickable-link:focus, .page-client .clickable-link:hover{
+  border: none!important;
+  box-shadow: 0 5px 20px 0 #ddd!important;
+  transition: none;
+}
+.app-intro-list .app-intro-asptheme, .app-intro-list .app-intro-phptheme {
+  margin-bottom: 20px!important;
+  background: #fafafa!important;
+  border-radius: var(--aui-radius)!important;
+}
+.page-client .index-box .index-app-header-list li{
+  padding-bottom: 10px!important;
+}
+.page-client .page-with-sidebar .content {
+  -ms-flex-preferred-size: 70%!important;
+  flex-basis: 70%!important;
+}
+@media screen and (min-width: 1600px) {
+  .page-client .page-with-sidebar .content{
+    padding-right:15%;
+  }
+}
+.page-client .app-intro-list .app-theme-image img {
+  border-radius: var(--aui-radius-sm)!important;
+}
+.page-client .index-box .index-app-header-list {
+  margin-bottom: 20px!important;
+  border-bottom: 2px solid var(--aui-line)!important;
+}
+.page-client .app-intro-list .app-intro-aspplugin:hover, .page-client .app-intro-list .app-intro-phpplugin:hover {
+  border-radius: var(--aui-radius)!important;
+  background: #fff!important;
+  box-shadow: 0 5px 20px 0 #ddd!important;
+}
+.page-client .app-intro-list .app-intro-aspplugin, .page-client .app-intro-list .app-intro-phpplugin {
+  border-radius: var(--aui-radius)!important;
+}
+.button-dependency-app{
+  background-color: #70bd70!important;
+  border-radius: var(--aui-radius-sm)!important;
+}
+.app-intro-list .app-intro-aspplugin .app-container .app-plugin-image img, .app-intro-list .app-intro-phpplugin .app-container .app-plugin-image img {
+  border-radius: var(--aui-radius)!important;
+}
+.page-client .button, .page-client a.link-button {
+  background: #3a6ea5!important;
+  padding: 8px 15px!important;
+  border-radius: var(--aui-radius-sm)!important;
+  border: none!important;
+}
+.page-client .sitemap{
+  padding-left: 10px!important;
+  padding-top: 30px!important;
+}
+.page-client .button:hover, .page-client a.link-button:hover {
+  background: var(--aui-accent-hover)!important;
+}
+.app-content .app-content-data .tabs {
+  border-top: 1px solid #ddd!important;
+  border-bottom:none!important;
+}
+strong.FavoritesButton, strong.WorkOrderButton, strong.WorkOrderWarningButton {
+  border-radius: var(--aui-radius-sm)!important;
+}
+#tab-buy-info p {
+  line-height: 2!important;
+}
+.app-content .app-content-data .tabs li a:focus, .app-content .app-content-data .tabs li a:hover {
+  border-bottom:none!important;
+}
+.app-content .app-content-data .tabs li a, .app-content .app-content-data .tabs li.on a {
+  height: 39px!important;
+  color: var(--aui-ink) !important;
+}
+.app-plugin-content p, .app-intro-list .app-theme-title p {
+  color:#757c84!important;
+}
+.app-intro-list .app-theme-title p {
+  margin-bottom: 10px!important;
+}
+.app-theme-title h3 {
+  margin: 1em 0 .5em 0!important;
+}
+.app-intro-list .app-intro-aspplugin .app-container .price, .app-intro-list .app-intro-phpplugin .app-container .price {
+  background: none!important;
+}
+.page-client #divCatalog ul li::before {
+  color: var(--aui-accent)!important;
+}
+.misc-return-top-wrapper {
+  display: none!important;
+}
+.circle-content .app-container .app-circle-download {
+  font-size: 1em!important;
+}
+.circle-content {
+  border: 1px solid var(--aui-line)!important;
+}
+.circle-info-with-comment {
+  margin-bottom: 10px!important;
+}
+.page-client .page-with-sidebar .sidebar {
+  margin-right: 20px!important;
+  width: 220px!important;
+}
+.app-content .app-content-header .app-header-image .app-header-image-img {
+  border: 1px solid var(--aui-line)!important;
+  padding: 0!important;
+  border-radius: var(--aui-radius)!important;
+}
+.app-content .app-content-header .app-header-detail .app-download em {
+  border-radius: var(--aui-radius-sm)!important;
+  padding: 7px 10px!important;
+  margin-left: 5px!important;
+}
+.app-content .app-content-header .app-header-detail h3 {
+  color:var(--aui-ink)!important;
+  text-align: left!important;
+  padding-top: 10px!important;
+}
+.page-with-sidebar .content h2 {
+  margin-left: 0!important;
+}
+.circle-info-with-comment .app-container, .circle-info .app-container {
+  padding: 1em!important;
+}

@@ -1,0 +1,373 @@
+/* AdminUI Plus · 响应式（1300px / 992px 断点）
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+/*responsive*/
+@media screen and (max-width: 1300px) {
+  .header .userbtn .z-blog{
+    display: none;
+  }
+}
+@media screen and (max-width: 992px) {
+  body {
+    font-size: 14px!important;
+  }
+  .editmod3{
+    width:100%;
+  }
+  #editor_content .edui-editor-iframeholder img{
+    max-width: 100%;
+  }
+  /*手机端编辑器【传图-地图-传视频】宽度调整和细节优化*/
+  #edui114_content,
+  #edui124_body,#edui124_iframe,#edui124_iframe #wrapper,
+  #edui137_body,#edui137_iframe{
+    max-width: 350px !important;
+  }
+
+  .boxfloat{
+    position: static!important;
+  }
+  .header {
+    position: relative;
+    z-index: 9999999;
+  }
+  .header .user {
+    margin-top: 330px;
+    width: 100%;
+    z-index: 99999;
+    position: static;
+    flex: 1;
+    margin-right: 20px;
+  }
+  aside.left, .header .menu, .header .user, .userbtn .z-blog {
+    display: none;
+  }
+  .header .logo, .logo img {
+    width: var(--aui-sidebar-w-sm);
+    height:var(--aui-header-h);
+  }
+  .menu-icon {
+    right:70px;
+  }
+  .quick-menu-icon {
+    right:0;
+  }
+  .menu-icon, .quick-menu-icon {
+    display: block;
+    cursor: pointer;
+    width:var(--aui-header-h);
+    height:var(--aui-header-h);
+    text-align: center;
+    padding-top:18px;
+    position: absolute;
+  }
+  .menu-icon i, .quick-menu-icon i {
+    font-size: 24px;
+    color: var(--aui-accent);
+  }
+  .header .menu {
+    height: 180px;
+    width: 100%;
+    z-index: 9999;
+    position: absolute;
+    top: var(--aui-header-h);
+    left: 0;
+    border-top: 1px solid var(--aui-line);
+    background: var(--aui-bg);
+  }
+  #topmenu {
+    height: 90px;
+    width: 100%;
+    display: block;
+    padding: 20px;
+    overflow-x: scroll;
+    background: #fff;
+    position: relative;
+    display: flex;
+    white-space: nowrap;
+  }
+  #topmenu li {
+    margin: 0 10px 10px 0;
+    box-sizing: border-box;
+    height: 50px;
+    overflow: hidden;
+    line-height: 50px;
+    flex: 0 0 auto;
+  }
+  #topmenu li a {
+    width: 100%;
+  }
+  body.menu-open {
+    overflow: hidden;
+  }
+  .header .user{
+    position: static;
+  }
+  .header .user .decoration{
+    position: absolute;
+    top: calc(var(--aui-header-h) + 90px + 15px);
+    left: 20px;
+    /*transform: rotate(30deg);*/
+    overflow: hidden;
+    /*filter: drop-shadow(5px 5px 30px rgba(0, 0, 0, .2));*/
+    /*animation: spin 5s linear infinite;*/
+  }
+  .header .user .decoration i{
+    font-size: 60px;
+    color: #fff;
+  }
+   
+  .left.active {
+    display: block;
+    z-index: 9999;
+    background-color: var(--aui-bg);
+    height: calc(100% + var(--aui-header-h));
+    top: var(--aui-header-h);
+    left: 0;
+    overflow-y: auto;
+  }
+  .left.active #leftmenu {
+    height: calc(100% + 50px);
+  }
+  
+  .main {
+    padding-left: 0;
+    padding:0 10px;
+  }
+  #tbUpdateInfo, #thankslist {
+    box-sizing: border-box;
+    width: 100%;
+  }
+  #tbUpdateInfo {
+    margin-right: 0;
+  }
+  #tbStatistic .td20 {
+    width: 20%;
+  }
+  #tbStatistic .td30 {
+    width: 30%;
+  }
+  #thankslist .td20 {
+    width: 20%;
+  }
+  .main > #divMain > div[class^="divHeader"], .main > #divMain2 > div[class^="divHeader"] {
+    margin-top: 0;
+  }
+  #tbUpdateInfo p {
+    line-height: 1.5;
+    padding: 7px 15px;
+  }
+  
+  #divBox, #divEditRight, #divFloat, #btnPost,
+  .widget-left,.siderbar-list,.siderbar-list,.siderbar-drop,.siderbar-sort-list,
+  .widget-list-note, .siderbar-note,.siderbar-sort-list .widget,.siderbar-sort-list,
+  #divEditRight .editmod > select, #divEditRight .editmod > input[type="text"] {
+    width: 100%;
+  }
+  .widget{
+    width:calc(100% - 2*20px);
+  }
+  .siderbar-sort-list .widget{
+    width:calc(100% - 2*4px);
+  }
+  #divMain2{
+    min-width: auto!important;
+  }
+  .SubMenu{
+    margin-bottom:0;
+  }
+  .widget-left{
+    margin-right:0;
+    float: none;
+    clear: none;
+  }
+  .widget-list {
+    min-width: auto;
+    margin-right: 0;
+  }
+  .siderbar-list{
+    float: none;
+    margin-top: 20px;
+  }
+  .siderbar-drop{
+    margin:0;
+  }
+  #divEditRight {
+    margin-left: 0;
+    text-align: left;
+  }
+  .editmod2 {
+    padding-right: 0;
+  }
+  #ui-datepicker-div{
+    z-index: 99999!important;
+  }
+  .divHeader {
+    font-size: 1.2em;
+  }
+  #divMain2 #search select.edit{
+    width: 18%!important;
+    vertical-align: middle;
+  }
+  #divMain2 #search input[name="search"],
+  #divMain2 form.search input[name="search"]{
+    width: 50%!important;
+    vertical-align: middle;
+  }
+  /* 评论管理底部的无钩子浮动处理*/
+  form p {
+    float: none !important;
+    padding-bottom: 0;
+  }
+  #divMain2 #search input[type="submit"],
+  #divMain2 form.search input[type="submit"]{
+    /*margin-left: -10px;*/
+  }
+  #divMain2 #search input.button{
+    width: 20%!important;
+  }
+  
+  #divMain table{
+    display: block;
+    overflow-x: auto;
+    width: 100%;
+    -webkit-text-size-adjust: none/*解决ios设置white-space: nowrap后表格字体莫名变大*/
+  }
+  #divMain table th,
+  #divMain table td{
+    font-size: 14px;
+    padding-left:15px;
+    padding-right:20px;
+    white-space: nowrap;/*核心*/
+  }
+  #divMain table th{
+    padding-left:12px;
+  }
+  #divMain .tab-content table td{
+    white-space: normal;
+  }
+  #divMain .tab-content table td input,
+  #divMain .tab-content table textarea{
+    width: 100%!important;
+  }
+  .page-footer {
+    padding-left: 0 !important;
+  }
+  #divMain form{
+    overflow-x: auto;
+    box-sizing: border-box;
+  }
+  #frmTheme div.theme {
+    width: calc(50% - 5px);
+    margin-right: 10px;
+    margin-bottom: 10px;
+  }
+  #frmTheme div.theme:nth-child(2n+1) {
+    margin-right: 0;
+  }
+  form#frmTheme .theme:nth-child(5n+3) {
+    margin-right: 10px;
+  }
+  #frmTheme div.theme-img span {
+    height: 15vh;
+  }
+  #frmTheme div.theme i[class^="icon-"]{
+    font-size: 12px!important;
+  }
+  .ui-dialog{
+    width: calc(100% - 2*10px)!important;
+    left: 10px!important;
+  }
+  /*jq ui拖拽在移动端的毛病，添加了一则温馨提示*/
+  .widget-list-note:after{
+    content: 'jQueryUI库的拖拽在移动端不太行，也会影响滑动，请触摸空白处滑动页面';
+    color:#e14f4f;
+  }
+  #divMain input[type="text"], #divMain select, #divMain textarea, form.search input[type="file"] {
+    width: 100%;
+  }
+  #divMain textarea{
+    width: 100%!important;
+  }
+  .page-client #divComments.sidebar-item{
+    margin-bottom: 0!important;
+  }
+  .page-client .circle-info,.page-client .circle-info-with-comment{
+    margin-bottom:10px!important;
+  }
+  .circle-content .app-container .app-circle-download {
+    margin: 0 0 1em 0!important;
+  }
+  .app-content .app-content-data .contents{
+    padding:30px 0!important;
+  }
+  .app-intro-list .app-intro-asptheme, .app-intro-list .app-intro-phptheme {
+    margin-bottom: 10px !important;
+  }
+  .page-client .app-content .app-content-header{
+    flex-wrap: wrap!important;
+  }
+  .app-content-asptheme .app-header-image img, .app-content-phptheme .app-header-image img {
+    width: 100%!important;
+    height: 100%!important;
+  }
+  .app-intro-list .app-intro-aspplugin, .app-intro-list .app-intro-phpplugin{
+    width: 90%!important;
+    margin-right: 0!important;
+  }
+  .app-content .app-content-header .app-header-detail {
+    margin: 0 1em 0 1em!important;
+  }
+  .app-content .app-content-data .tabs{
+    margin-top: 20px!important;
+  }
+  .app-content .app-content-data .tabs li a{
+    margin: 0!important;
+    padding: 0 10px!important;
+  }
+  .app-content .app-content-data .contents{
+    padding: 10px!important;
+    margin-top: 10px!important;
+  }
+  .app-content .app-content-data .contents p{
+    padding-bottom: 5px!important;
+  }
+  .app-content-aspplugin .app-header-image, .app-content-phpplugin .app-header-image{
+    text-align:center!important;
+    padding-top: 20px!important;
+  }
+  .page-client .sitemap{
+    padding-left: 0px!important;
+  }
+  div.hint {
+    position: fixed;
+    width: 100%;
+    left: 0;
+    transform:none;
+    margin-top: calc(var(--aui-header-h) + 0px);
+  }
+  div.hint p{
+    line-height: 2.5em;
+    opacity: .95;
+    border-radius: 0;
+    text-align: center;
+    border: none;
+  }
+  div.hint p.hint_good, div.hint p.hint_succeed,
+  div.hint p.hint_good a, div.hint p.hint_succeed a,
+  div.hint p.hint_tips,
+  div.hint p.hint_bad, div.hint p.hint_failed{
+    border-left:none;
+  }
+  input.edit{
+    width: 100%;
+  }
+  .toptop{
+    right:10px;
+  }
+  .app-download > .FavoritesButton{
+    clear: none!important;
+  }
+}

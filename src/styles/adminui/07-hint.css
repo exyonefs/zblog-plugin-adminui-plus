@@ -1,0 +1,51 @@
+/* AdminUI Plus · 顶部提示条与批量操作链接
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+div.hint {
+  width: calc(100% - var(--aui-sidebar-w) - 20px);
+  position: absolute;
+  top: 0;
+  z-index: 9;
+  margin-top: calc(var(--aui-header-h) + 20px);
+  left: var(--aui-sidebar-w);
+  text-align: left;
+}
+div.hint a{
+  text-decoration: underline;
+}
+div.hint p{
+  width: 100%;
+  line-height: 2.4em;
+  padding-left: 1em;
+  border-radius: var(--aui-radius);
+}
+div.hint p::before{
+  font-size: 18px;
+}
+div.hint p.hint_bad, div.hint p.hint_failed {
+  border-left: 5px solid #ffc1c1;
+  color: #8c0a0a;
+}
+div.hint p.hint_good, div.hint p.hint_succeed,
+div.hint p.hint_good a, div.hint p.hint_succeed a{
+  border-left: 5px solid #93cc8b;
+  color: #166c17;
+  background: #d9e8d6;
+}
+div.hint p.hint_good a{
+  border-left:none;
+}
+div.hint p.hint_tips {
+  border-left: 5px solid #aab7e6;
+  color: var(--aui-accent);
+  background: #e4eafd;
+}
+/*清除个别应用多余的p的间距（原版声明的值非法，浏览器忽略，保留空规则会误导维护者，故移除）*/
+#batch a, p.hint a {
+  color: var(--aui-accent);
+}
+#batch a:hover, p.hint a:hover {
+  text-decoration: underline;
+}

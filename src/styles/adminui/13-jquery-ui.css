@@ -1,0 +1,47 @@
+/* AdminUI Plus · jQuery UI 日期选择器/对话框与 LinksManage 覆写
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+/*override /zb_system/css/jquery-ui.custom.css*/
+.ui-datepicker-calendar .ui-state-default{
+  text-align: center;
+}
+#ui-datepicker-div{
+  left:auto!important;
+  position: fixed!important;
+  top: 50% !important;
+  left: 50% !important;
+  border-radius: 8px!important;
+  transform: translate(-50%, -50%) !important;  
+}
+#ui-datepicker-div table{
+  box-shadow: none !important;
+}
+.ui-datepicker{
+  padding:.5em!important;
+}
+.ui-widget.ui-widget-content {
+  border: none!important;
+  box-shadow: 1px 12px 62px 0 rgba(0, 0, 0, .2) !important;
+}
+.ui-slider-horizontal.ui-widget-content{
+  box-shadow:none!important;
+  background: var(--aui-bg);
+}
+.ui-datepicker{
+  z-index: 99999999!important;
+}
+.ui-widget-header {
+  line-height: 1.8!important;
+}
+.ui-widget-header, .ui-widget-content {
+  border: none!important;
+}
+.ui-dialog .ui-dialog-content {
+  padding: 2em 0 .5em 1em!important;
+}
+/*override /zb_users/plugin/LinksManage/var/style.css*/
+.ui-sortable-handle .fisrt input{
+  width: auto!important;
+}

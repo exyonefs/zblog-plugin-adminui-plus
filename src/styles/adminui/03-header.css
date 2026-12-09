@@ -1,0 +1,39 @@
+/* AdminUI Plus · 页头（logo、顶部导航、用户区）
+ * 来源：原版 AdminUI 2.1 custom.css（© 随然，https://ranzt.com/）无损拆分
+ * 拆分与令牌化：exyone（https://blog.exyon.ee/），不改变任何计算值
+ */
+
+.header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background: #fff;
+  height:var(--aui-header-h);
+  box-shadow: var(--aui-shadow-card);
+}
+.header .user, .header .menu {
+  flex: 1;
+  position: static;
+}
+.header .logo {
+  padding:0;
+}
+.header .user {
+  order: 2;
+  margin-right: 20px;
+}
+.header .user, .header .userbtn a, .header .userbtn a:hover {
+  color:var(--aui-ink);
+}
+.header .menu {
+  order: 0;
+  display: flex;
+  flex: 3;
+}
+.logo img {
+  background: url("../../img/logo.svg") center center no-repeat;
+  display: block;
+}
+.header .logo {
+  width: var(--aui-sidebar-w);
+}
