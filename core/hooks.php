@@ -9,7 +9,7 @@
  * 只接管后台 head，用于输出构建产物。
  */
 
-function adminui_plus_hooks_register()
+function exyone_adminui_plus_hooks_register()
 {
     static $registered = false;
     if ($registered) {
@@ -17,10 +17,10 @@ function adminui_plus_hooks_register()
     }
     $registered = true;
 
-    Add_Filter_Plugin('Filter_Plugin_Admin_Header', 'adminui_plus_hooks_admin_header');
+    Add_Filter_Plugin('Filter_Plugin_Admin_Header', 'exyone_adminui_plus_hooks_admin_header');
 }
 
-function adminui_plus_hooks_admin_header()
+function exyone_adminui_plus_hooks_admin_header()
 {
-    adminui_plus_enqueue();
+    exyone_adminui_plus_enqueue();
 }

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugin version="php">
-<id>adminui_plus</id>
+<id>exyone_adminui_plus</id>
 <name>AdminUI Plus 响应式后台</name>
 <url>https://ranzt.com/</url>
 <note>样式完全复刻 AdminUI 2.1 | TypeScript | 响应式 | 移动端抽屉</note>

@@ -14,10 +14,10 @@ import { runMobileNav } from './lib/mobile-nav';
 import './styles/index.css';
 
 function boot(): void {
-  if (window.__ADMINUI_PLUS__) {
+  if (window.__EXYONE_ADMINUI_PLUS__) {
     return;
   }
-  window.__ADMINUI_PLUS__ = true;
+  window.__EXYONE_ADMINUI_PLUS__ = true;
 
   // 必须在 DOM 加载完成后执行，否则部分动态节点尚未渲染、无法查找到
   runAdminTweaks();

@@ -16,18 +16,18 @@ require_once dirname(__FILE__) . '/../../../../zb_system/function/c_system_admin
 $action = 'root';
 $zbp->Load();
 
-if (!function_exists('adminui_plus_admin_header')) {
+if (!function_exists('exyone_adminui_plus_admin_header')) {
     $zbp->ShowError(48);
     die();
 }
 
-adminui_plus_admin_header(defined('ADMINUI_PLUS_NAME') ? ADMINUI_PLUS_NAME : 'AdminUI Plus');
+exyone_adminui_plus_admin_header(defined('EXYONE_ADMINUI_PLUS_NAME') ? EXYONE_ADMINUI_PLUS_NAME : 'AdminUI Plus');
 
-$adminui_version = defined('ADMINUI_PLUS_VERSION') ? ADMINUI_PLUS_VERSION : '1.2.0';
-$adminui_original_author = defined('ADMINUI_PLUS_AUTHOR_ORIGINAL') ? ADMINUI_PLUS_AUTHOR_ORIGINAL : '随然';
-$adminui_original_url = defined('ADMINUI_PLUS_AUTHOR_ORIGINAL_URL') ? ADMINUI_PLUS_AUTHOR_ORIGINAL_URL : 'https://ranzt.com/';
-$adminui_upgrade_author = defined('ADMINUI_PLUS_AUTHOR_UPGRADE') ? ADMINUI_PLUS_AUTHOR_UPGRADE : 'exyone';
-$adminui_upgrade_url = defined('ADMINUI_PLUS_AUTHOR_UPGRADE_URL') ? ADMINUI_PLUS_AUTHOR_UPGRADE_URL : 'https://blog.exyon.ee/';
+$adminui_version = defined('EXYONE_ADMINUI_PLUS_VERSION') ? EXYONE_ADMINUI_PLUS_VERSION : '1.2.0';
+$adminui_original_author = defined('EXYONE_ADMINUI_PLUS_AUTHOR_ORIGINAL') ? EXYONE_ADMINUI_PLUS_AUTHOR_ORIGINAL : '随然';
+$adminui_original_url = defined('EXYONE_ADMINUI_PLUS_AUTHOR_ORIGINAL_URL') ? EXYONE_ADMINUI_PLUS_AUTHOR_ORIGINAL_URL : 'https://ranzt.com/';
+$adminui_upgrade_author = defined('EXYONE_ADMINUI_PLUS_AUTHOR_UPGRADE') ? EXYONE_ADMINUI_PLUS_AUTHOR_UPGRADE : 'exyone';
+$adminui_upgrade_url = defined('EXYONE_ADMINUI_PLUS_AUTHOR_UPGRADE_URL') ? EXYONE_ADMINUI_PLUS_AUTHOR_UPGRADE_URL : 'https://blog.exyon.ee/';
 $adminui_log_url = 'https://ranzt.com/zblog-chajian/AdminUI.html#log';
 
 $adminui_info = array(
@@ -36,7 +36,7 @@ $adminui_info = array(
     array('name' => '升级作者', 'value' => $adminui_upgrade_author . '（工程重构、TypeScript 重写与缺陷修复）', 'url' => $adminui_upgrade_url),
     array('name' => '样式来源', 'value' => 'AdminUI 2.1 custom.css 无损拆分 + 令牌化，计算值与原版一致'),
     array('name' => '前端技术', 'value' => 'TypeScript + 原版 CSS（无 Vue / 无 Tailwind）'),
-    array('name' => '运行时资源', 'value' => 'dist/adminui-plus.css + dist/adminui-plus.js'),
+    array('name' => '运行时资源', 'value' => 'dist/exyone-adminui-plus.css + dist/exyone-adminui-plus.js'),
     array('name' => '外部依赖', 'value' => '0（无 CDN、无字体）'),
 );
 ?>
@@ -64,4 +64,4 @@ $adminui_info = array(
 </div>
 
 <?php
-adminui_plus_admin_footer();
+exyone_adminui_plus_admin_footer();

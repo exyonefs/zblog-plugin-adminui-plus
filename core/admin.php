@@ -12,14 +12,14 @@
 /**
  * 后台页权限校验：无权限或未启用插件时终止请求
  */
-function adminui_plus_admin_check()
+function exyone_adminui_plus_admin_check()
 {
     global $zbp;
     if (!$zbp->CheckRights('root')) {
         $zbp->ShowError(6);
         die();
     }
-    if (!$zbp->CheckPlugin('adminui_plus')) {
+    if (!$zbp->CheckPlugin('exyone_adminui_plus')) {
         $zbp->ShowError(48);
         die();
     }
@@ -28,7 +28,7 @@ function adminui_plus_admin_check()
 /**
  * 探测官方后台模板目录（兼容历史版本目录名差异）
  */
-function adminui_plus_admin_path()
+function exyone_adminui_plus_admin_path()
 {
     global $zbp, $blogpath;
     if (isset($blogpath) && $blogpath !== '') {
@@ -47,7 +47,7 @@ function adminui_plus_admin_path()
 /**
  * admin_header.php 依赖若干全局变量，进入模板作用域前补齐缺失项
  */
-function adminui_plus_admin_prepare_scope($title)
+function exyone_adminui_plus_admin_prepare_scope($title)
 {
     global $zbp, $bloghost, $blogname, $blogsubname, $blogtitle, $blogversion;
     global $lang, $option, $action;
@@ -96,15 +96,15 @@ function adminui_plus_admin_prepare_scope($title)
 /**
  * 输出官方后台 header 与 top（进入 #divMain 页面主体之前）
  */
-function adminui_plus_admin_header($title)
+function exyone_adminui_plus_admin_header($title)
 {
     global $zbp, $blogpath, $bloghost, $blogname, $blogsubname, $blogtitle;
     global $blogtheme, $blogstyle, $blogversion, $lang, $option, $action, $cookiespath;
 
-    adminui_plus_admin_check();
-    adminui_plus_admin_prepare_scope($title);
+    exyone_adminui_plus_admin_check();
+    exyone_adminui_plus_admin_prepare_scope($title);
 
-    $admin_path = adminui_plus_admin_path();
+    $admin_path = exyone_adminui_plus_admin_path();
     require $admin_path . 'admin_header.php';
     require $admin_path . 'admin_top.php';
 }
@@ -112,12 +112,12 @@ function adminui_plus_admin_header($title)
 /**
  * 输出官方后台 footer 并结束计时
  */
-function adminui_plus_admin_footer()
+function exyone_adminui_plus_admin_footer()
 {
     global $zbp, $blogpath, $bloghost, $blogname, $blogsubname, $blogtitle;
     global $blogtheme, $blogstyle, $blogversion, $lang, $option, $action, $cookiespath;
 
-    $admin_path = adminui_plus_admin_path();
+    $admin_path = exyone_adminui_plus_admin_path();
     require $admin_path . 'admin_footer.php';
     RunTime();
 }

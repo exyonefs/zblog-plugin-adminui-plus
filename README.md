@@ -15,7 +15,7 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 插件 ID | `adminui_plus` |
+| 插件 ID | `exyone_adminui_plus` |
 | 名称 | AdminUI Plus 响应式后台 |
 | 版本 | 1.2.0 |
 | 升级作者 | exyone（exyone.dev@icloud.com） |
@@ -71,14 +71,14 @@
 
 插件通过 `Filter_Plugin_Admin_Header` 向后台 `<head>` 注入构建产物，不修改 Z-BlogPHP 系统文件：
 
-- 运行时只加载 `dist/adminui-plus.css` 与 `dist/adminui-plus.js` 两个文件，无外部 CDN、无字体依赖。
+- 运行时只加载 `dist/exyone-adminui-plus.css` 与 `dist/exyone-adminui-plus.js` 两个文件，无外部 CDN、无字体依赖。
 - PHP 侧为安全内核（exyone 重写）：`core/` 统一处理路径、资源版本（按文件修改时间）、钩子注册与后台页壳，卸载无数据库残留。
 - 插件后台首页展示原作者与升级作者信息（`ui/dashboard.php`）。
 
 ## 目录结构
 
 ```text
-adminui_plus/
+exyone_adminui_plus/
 ├─ src/                     # 前端源码
 │  ├─ lib/                  # admin-tweaks / mobile-nav / storage（TypeScript）
 │  ├─ img/logo.svg          # 原版 logo（© 随然，构建时内联）
@@ -93,7 +93,7 @@ adminui_plus/
 ├─ ui/dashboard.php         # 插件后台首页
 ├─ dev/                     # 本地预览（harness.html + 真实后台 admin2.css）
 ├─ build/
-│  ├─ release.mjs           # 生成可安装目录 release/adminui_plus/
+│  ├─ release.mjs           # 生成可安装目录 release/exyone_adminui_plus/
 │  └─ check-dist.mjs        # 产物完整性校验
 ├─ postcss.config.js / .browserslistrc / .stylelintrc.json / tsconfig.json
 ├─ main.php / include.php / bootstrap.php / plugin.xml / logo.png
@@ -106,8 +106,8 @@ adminui_plus/
 
 ```bash
 npm install          # 按锁文件一次性安装全部开发依赖
-npm run build        # 输出 dist/adminui-plus.css 与 dist/adminui-plus.js
-npm run release      # 额外生成 release/adminui_plus/ 安装目录
+npm run build        # 输出 dist/exyone-adminui-plus.css 与 dist/exyone-adminui-plus.js
+npm run release      # 额外生成 release/exyone_adminui_plus/ 安装目录
 npm run typecheck    # TypeScript 检查
 npm run lint:css     # Stylelint 检查
 node build/check-dist.mjs  # 产物完整性校验

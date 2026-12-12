@@ -7,29 +7,29 @@
  * - 升级：exyone（https://blog.exyon.ee/）—— 安全内核、前端工程化与缺陷修复
  */
 
-RegisterPlugin('adminui_plus', 'ActivePlugin_adminui_plus');
+RegisterPlugin('exyone_adminui_plus', 'ActivePlugin_exyone_adminui_plus');
 
 require_once __DIR__ . '/bootstrap.php';
 
 /**
  * 激活插件：注册后台 head 注入钩子
  */
-function ActivePlugin_adminui_plus()
+function ActivePlugin_exyone_adminui_plus()
 {
-    adminui_plus_hooks_register();
+    exyone_adminui_plus_hooks_register();
 }
 
-function InstallPlugin_adminui_plus()
+function InstallPlugin_exyone_adminui_plus()
 {
     /* 纯界面插件：不写配置、不建数据表，安装无需操作 */
 }
 
-function UninstallPlugin_adminui_plus()
+function UninstallPlugin_exyone_adminui_plus()
 {
     /* 不产生数据库残留，卸载无需清理 */
 }
 
-function UpdatePlugin_adminui_plus()
+function UpdatePlugin_exyone_adminui_plus()
 {
     /* 升级无需数据迁移 */
 }

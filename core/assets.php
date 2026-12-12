@@ -13,9 +13,9 @@
 /**
  * 资源版本号：优先取文件修改时间（改文件即失效缓存），缺省回退插件版本
  */
-function adminui_plus_asset_version($file)
+function exyone_adminui_plus_asset_version($file)
 {
-    $absolute = adminui_plus_path('dist/' . ltrim($file, '/'));
+    $absolute = exyone_adminui_plus_path('dist/' . ltrim($file, '/'));
     if (is_file($absolute)) {
         $modified = @filemtime($absolute);
         if ($modified) {
@@ -23,22 +23,22 @@ function adminui_plus_asset_version($file)
         }
     }
 
-    return defined('ADMINUI_PLUS_VERSION') ? ADMINUI_PLUS_VERSION : '1.2.0';
+    return defined('EXYONE_ADMINUI_PLUS_VERSION') ? EXYONE_ADMINUI_PLUS_VERSION : '1.2.0';
 }
 
 /**
  * dist 产物是否齐备（缺失时不注入，避免后台裸加载 404）
  */
-function adminui_plus_assets_ready()
+function exyone_adminui_plus_assets_ready()
 {
-    return is_file(adminui_plus_path('dist/adminui-plus.css'))
-        && is_file(adminui_plus_path('dist/adminui-plus.js'));
+    return is_file(exyone_adminui_plus_path('dist/exyone-adminui-plus.css'))
+        && is_file(exyone_adminui_plus_path('dist/exyone-adminui-plus.js'));
 }
 
 /**
  * 向后台 <head> 注入样式与脚本（每次请求只执行一次）
  */
-function adminui_plus_enqueue()
+function exyone_adminui_plus_enqueue()
 {
     static $done = false;
     if ($done) {
@@ -46,16 +46,16 @@ function adminui_plus_enqueue()
     }
     $done = true;
 
-    if (!adminui_plus_assets_ready()) {
+    if (!exyone_adminui_plus_assets_ready()) {
         return;
     }
 
-    $css = adminui_plus_dist_url('adminui-plus.css') . '?v=' . adminui_plus_asset_version('adminui-plus.css');
-    $js = adminui_plus_dist_url('adminui-plus.js') . '?v=' . adminui_plus_asset_version('adminui-plus.js');
+    $css = exyone_adminui_plus_dist_url('exyone-adminui-plus.css') . '?v=' . exyone_adminui_plus_asset_version('exyone-adminui-plus.css');
+    $js = exyone_adminui_plus_dist_url('exyone-adminui-plus.js') . '?v=' . exyone_adminui_plus_asset_version('exyone-adminui-plus.js');
 
     // viewport 与原版 AdminUI 完全一致；theme-color 取原版工作台底色
     echo '<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">' . "\r\n";
     echo '<meta name="theme-color" content="#f1f2f4">' . "\r\n";
-    echo '<link rel="stylesheet" id="adminui-plus-css" href="' . htmlspecialchars($css, ENT_QUOTES, 'UTF-8') . '">' . "\r\n";
-    echo '<script defer id="adminui-plus-js" src="' . htmlspecialchars($js, ENT_QUOTES, 'UTF-8') . '"></script>' . "\r\n";
+    echo '<link rel="stylesheet" id="exyone-adminui-plus-css" href="' . htmlspecialchars($css, ENT_QUOTES, 'UTF-8') . '">' . "\r\n";
+    echo '<script defer id="exyone-adminui-plus-js" src="' . htmlspecialchars($js, ENT_QUOTES, 'UTF-8') . '"></script>' . "\r\n";
 }

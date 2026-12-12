@@ -7,8 +7,8 @@
  */
 import { readFileSync } from 'node:fs';
 
-const css = readFileSync('dist/adminui-plus.css', 'utf8');
-const js = readFileSync('dist/adminui-plus.js', 'utf8');
+const css = readFileSync('dist/exyone-adminui-plus.css', 'utf8');
+const js = readFileSync('dist/exyone-adminui-plus.js', 'utf8');
 
 const checks = {
   '令牌定义': /--aui-accent:\s*#3d69aa/.test(css),

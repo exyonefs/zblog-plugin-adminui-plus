@@ -9,7 +9,7 @@
 declare global {
   interface Window {
     /** 防止脚本重复初始化（多次注入时） */
-    __ADMINUI_PLUS__?: boolean;
+    __EXYONE_ADMINUI_PLUS__?: boolean;
   }
 }
 

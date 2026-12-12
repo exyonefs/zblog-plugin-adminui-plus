@@ -6,8 +6,8 @@
  * - 升级：exyone（https://blog.exyon.ee/）
  *
  * 构建目标：一次产出两个稳定文件
- *   dist/adminui-plus.js    （原生 JS，IIFE，无外部依赖）
- *   dist/adminui-plus.css   （原版 AdminUI 2.1 样式，logo.svg 按需内联）
+ *   dist/exyone-adminui-plus.js    （原生 JS，IIFE，无外部依赖）
+ *   dist/exyone-adminui-plus.css   （原版 AdminUI 2.1 样式，logo.svg 按需内联）
  */
 import { defineConfig } from 'vite';
 import { fileURLToPath, URL } from 'node:url';
@@ -31,11 +31,11 @@ export default defineConfig({
       input: fileURLToPath(new URL('./src/main.ts', import.meta.url)),
       output: {
         format: 'iife',
-        entryFileNames: 'adminui-plus.js',
+        entryFileNames: 'exyone-adminui-plus.js',
         assetFileNames: (assetInfo) => {
           const name = assetInfo.name || '';
           if (name.endsWith('.css')) {
-            return 'adminui-plus.css';
+            return 'exyone-adminui-plus.css';
           }
           return 'assets/[name][extname]';
         },
