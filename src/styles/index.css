@@ -25,6 +25,8 @@
 @import './adminui/13-jquery-ui.css';
 @import './adminui/14-misc.css';
 @import './adminui/15-responsive.css';
+/* 合并自 AdminFixedBar：后台顶栏与桌面端侧栏固定，放最后确保覆盖官方响应式定位 */
+@import './fixed-bar.css';
 
 /* 原版可选样式：原版 include.php 中默认未启用，保持注释状态以还原行为 */
 /* @import './fixed-mobile-header.css'; */

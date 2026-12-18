@@ -37,6 +37,7 @@ $adminui_info = array(
     array('name' => '样式来源', 'value' => 'AdminUI 2.1 custom.css 无损拆分 + 令牌化，计算值与原版一致'),
     array('name' => '前端技术', 'value' => 'TypeScript + 原版 CSS（无 Vue / 无 Tailwind）'),
     array('name' => '运行时资源', 'value' => 'dist/exyone-adminui-plus.css + dist/exyone-adminui-plus.js'),
+    array('name' => '1.3.0 合并', 'value' => '内置 AdminFixedBar 1.0.0 固定栏；移动端侧栏修复 JS 默认启用；分页选中标签尺寸统一'),
     array('name' => '外部依赖', 'value' => '0（无 CDN、无字体）'),
 );
 ?>

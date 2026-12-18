@@ -1,0 +1,30 @@
+/* AdminUI Plus · 后台固定栏（合并自 AdminFixedBar 1.0.0，© exyone）
+ * 状态类由 src/lib/fixed-bar.ts 添加；尺寸由 JS 实测后写入 CSS 变量。
+ * 选择器统一带 html 前缀抬高优先级，避免被官方后台/主题样式表覆盖顺序影响。
+ */
+
+html.afb-active .header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin-bottom: 0;
+  z-index: 9999;
+}
+html.afb-active.afb-left-fixed .left {
+  position: fixed;
+  top: var(--afb-header-h);
+  bottom: 0;
+  left: 0;
+  width: var(--afb-left-w);
+  margin: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 9998;
+}
+html.afb-active.afb-left-fixed .left #leftmenu {
+  padding-bottom: 20px;
+}
+html.afb-active .main {
+  padding-top: calc(var(--afb-header-h) + var(--afb-gap));
+}

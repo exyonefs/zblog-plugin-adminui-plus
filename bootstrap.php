@@ -10,7 +10,7 @@
  */
 
 if (!defined('EXYONE_ADMINUI_PLUS_VERSION')) {
-    define('EXYONE_ADMINUI_PLUS_VERSION', '1.2.0');
+    define('EXYONE_ADMINUI_PLUS_VERSION', '1.3.0');
 }
 
 /* 作者署名常量：严格区分原作者与升级作者，供插件首页展示 */

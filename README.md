@@ -17,16 +17,16 @@
 | --- | --- |
 | 插件 ID | `exyone_adminui_plus` |
 | 名称 | AdminUI Plus 响应式后台 |
-| 版本 | 1.2.0 |
+| 版本 | 1.3.0 |
 | 升级作者 | exyone（exyone.dev@icloud.com） |
 | 原作者 | 随然（AdminUI 2.1） |
 | 价格 | 免费（0） |
 | PHP 版本 | 7.4 |
 | 发布日期 | 2026-12-09 |
-| 最后修改 | 2026-12-09 |
+| 最后修改 | 2026-12-18 |
 | 入口文件 | `main.php`（包含 `ui/dashboard.php`） |
 | 级别 | 1 |
-| 冲突插件 | `AdminColor` |
+| 冲突插件 | `AdminColor`、`exyone_adminfixedbar`（后者功能已合并，勿同时启用） |
 
 ## 样式复刻说明
 
@@ -42,7 +42,7 @@
 
 ## 交互层：TypeScript 重写与缺陷修复
 
-`src/lib/admin-tweaks.ts`（原随然的 `custom.js`）与 `src/lib/mobile-nav.ts`（原 `nav.js`）重写，交互行为与原版一致，修复了以下原版缺陷：
+`src/lib/admin-tweaks.ts`（原随然的 `custom.js`）、`src/lib/mobile-nav.ts`（原 `nav.js`）与 `src/lib/fixed-bar.ts`（1.3.0 合并自 AdminFixedBar）重写，交互行为与原版一致，修复了以下原版缺陷：
 
 | # | 原版缺陷 | 修复 |
 | --- | --- | --- |
@@ -54,6 +54,12 @@
 | 6 | `scroll` 监听未标记 `passive`，滚动性能差 | `passive: true` |
 | 7 | 只在页面加载瞬间判断一次窗口宽度：桌面打开后旋转 / 缩放到移动端，菜单按钮永不出现；反之移动端残留遮罩与锁定滚动 | `matchMedia` 变更监听，进入移动端幂等初始化、离开时完整清理 |
 | 8 | 重复执行会重复注入图标按钮 | 初始化幂等 |
+
+## 1.3.0 合并与修复说明
+
+- **合并 AdminFixedBar 1.0.0**：原插件的后台顶栏固定、桌面端侧栏固定与 `.main` 占位补偿，移植为 `src/lib/fixed-bar.ts` + `src/styles/fixed-bar.css`，随本插件默认启用，不再需要单独安装旧插件。
+- **移动端侧栏修复 JS 默认启用**：`mobile-nav.ts` 的 `runMobileNav()` 一直在 `main.ts` 中默认调用；1.3.0 进一步让固定栏在 ≤992px 只固定顶栏、不固定侧栏，侧栏完全交给移动端抽屉菜单接管，避免两套逻辑互相覆盖。
+- **分页选中标签宽度统一**：Z-BlogPHP 当前页是 `<span>`、其余页码是 `<a>`，原样式只给 `<a>` 设了 40×40，导致选中标签宽度随数字位数与官方 padding 漂移；现通过 `#divMain .pagebar > span` 补齐同尺寸（不影响应用中心嵌套 span）。
 
 ## 前端工具链（渐进式升级基座）
 
@@ -80,11 +86,12 @@
 ```text
 exyone_adminui_plus/
 ├─ src/                     # 前端源码
-│  ├─ lib/                  # admin-tweaks / mobile-nav / storage（TypeScript）
+│  ├─ lib/                  # admin-tweaks / mobile-nav / fixed-bar / storage（TypeScript）
 │  ├─ img/logo.svg          # 原版 logo（© 随然，构建时内联）
 │  ├─ styles/
 │  │  ├─ tokens.css         # 设计令牌（139 处硬编码值的收敛）
 │  │  ├─ adminui/01~15.css  # 原版 custom.css 无损拆分
+│  │  ├─ fixed-bar.css      # 合并自 AdminFixedBar 的固定栏样式
 │  │  └─ index.css          # 样式入口（按原顺序引入）
 │  ├─ env.d.ts
 │  └─ main.ts               # 入口
@@ -124,6 +131,7 @@ npm run dev
 
 - Z-BlogPHP 1.7+，PHP 7.4 及以上。
 - 与 `AdminColor` 冲突（两者都修改后台配色），请勿同时启用。
+- 1.3.0 已合并 `exyone_adminfixedbar` 的固定栏功能，两者同时启用会重复注入固定栏逻辑，请勿同时启用（插件元数据已声明冲突）。
 - 采用官方后台 DOM 覆写，官方后台结构调整后可能需要同步更新选择器。
 
 ## 渐进式升级路线

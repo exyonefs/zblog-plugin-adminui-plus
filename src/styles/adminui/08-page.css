@@ -48,6 +48,18 @@
 .pagebar span {
   font-weight: normal;
 }
+/* 当前页在 Z-BlogPHP 中是 <span>（其余页码是 <a>），补齐与页码按钮一致的尺寸，
+ * 避免选中标签宽度/高度随数字位数与官方 padding 变化；> 限定直接子元素，
+ * 不影响应用中心 .page-client .pagebar a:hover span 等嵌套 span。 */
+#divMain .pagebar > span {
+  width: 40px;
+  height: 40px;
+  margin: 1px;
+  padding: 0;
+  display: inline-block;
+  line-height: 40px;
+  text-align: center;
+}
 .SubMenu a {
   float: left !important;
   background: #fff;

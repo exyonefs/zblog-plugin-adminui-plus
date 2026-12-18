@@ -11,6 +11,7 @@
 
 import { runAdminTweaks } from './lib/admin-tweaks';
 import { runMobileNav } from './lib/mobile-nav';
+import { runFixedBar } from './lib/fixed-bar';
 import './styles/index.css';
 
 function boot(): void {
@@ -22,6 +23,8 @@ function boot(): void {
   // 必须在 DOM 加载完成后执行，否则部分动态节点尚未渲染、无法查找到
   runAdminTweaks();
   runMobileNav();
+  // 先由移动端导航完成侧栏显隐，再测量固定栏尺寸，避免移动端误固定抽屉侧栏
+  runFixedBar();
 }
 
 if (document.readyState === 'loading') {
